@@ -9,7 +9,6 @@ Team CloudSync. Prototype of the Stage 2 design: MongoDB data model, loader, all
 | `queries.py` | Q1–Q6 (also runnable from the command line) |
 | `app.py` | Flask frontend: choose a query, run it, view results and run time |
 | `test_loader.py` | Self-check of the parser and tweet transform (no DB needed) |
-| `load_output.txt` | Console output of the full load (per-file record counts, sizes) |
 
 ## Setup
 ```bash
