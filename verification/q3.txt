@@ -1,0 +1,2 @@
+{'user_id': '1367380723', 'name': 'Netta Win!', 'screen_name': 'Hannah_DeForest', 'tweets': 325}
+1 rows in 477 ms

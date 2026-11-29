@@ -1,0 +1,12 @@
+{'rank': 1, 'country': 'United Kingdom', 'tweets': 8718}
+{'rank': 2, 'country': 'España', 'tweets': 3618}
+{'rank': 3, 'country': 'Portugal', 'tweets': 1143}
+{'rank': 4, 'country': 'France', 'tweets': 1034}
+{'rank': 5, 'country': 'Ireland', 'tweets': 965}
+{'rank': 6, 'country': 'United States', 'tweets': 847}
+{'rank': 7, 'country': 'Россия', 'tweets': 496}
+{'rank': 8, 'country': 'Italia', 'tweets': 470}
+{'rank': 9, 'country': 'Nederland', 'tweets': 450}
+{'rank': 10, 'country': 'Australia', 'tweets': 392}
+{'rank': '-', 'country': '(no place.country)', 'tweets': 1194253}
+11 rows in 293 ms

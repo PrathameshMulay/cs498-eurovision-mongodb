@@ -1,0 +1,51 @@
+{'name': 'Madame Monsieur #VOTEMERCY #13', 'screen_name': 'MadameMonsieur', 'tweets': 166, 'simple_%': 5.42, 'reply_%': 37.35, 'retweet_%': 54.82, 'quote_%': 2.41}
+{'name': 'El HuffPost', 'screen_name': 'ElHuffPost', 'tweets': 71, 'simple_%': 98.59, 'reply_%': 0.0, 'retweet_%': 1.41, 'quote_%': 0.0}
+{'name': 'SBS Australia', 'screen_name': 'SBS', 'tweets': 69, 'simple_%': 39.13, 'reply_%': 0.0, 'retweet_%': 53.62, 'quote_%': 7.25}
+{'name': 'Ned Raggett', 'screen_name': 'NedRaggett', 'tweets': 53, 'simple_%': 18.87, 'reply_%': 0.0, 'retweet_%': 77.36, 'quote_%': 3.77}
+{'name': 'eurovision_rtve', 'screen_name': 'eurovision_tve', 'tweets': 48, 'simple_%': 75.0, 'reply_%': 0.0, 'retweet_%': 22.92, 'quote_%': 2.08}
+{'name': 'MirandaN', 'screen_name': 'mirandan247', 'tweets': 44, 'simple_%': 0.0, 'reply_%': 0.0, 'retweet_%': 100.0, 'quote_%': 0.0}
+{'name': 'Eylon A. Levy', 'screen_name': 'EylonALevy', 'tweets': 42, 'simple_%': 23.81, 'reply_%': 23.81, 'retweet_%': 38.1, 'quote_%': 14.29}
+{'name': 'Tony Aguilar', 'screen_name': 'TonyAguilarOfi', 'tweets': 39, 'simple_%': 15.38, 'reply_%': 0.0, 'retweet_%': 84.62, 'quote_%': 0.0}
+{'name': 'entertainment.ie', 'screen_name': 'entertainmentIE', 'tweets': 34, 'simple_%': 82.35, 'reply_%': 11.76, 'retweet_%': 2.94, 'quote_%': 2.94}
+{'name': 'Chris Addison', 'screen_name': 'mrchrisaddison', 'tweets': 33, 'simple_%': 93.94, 'reply_%': 0.0, 'retweet_%': 3.03, 'quote_%': 3.03}
+{'name': 'Catherynne Valente', 'screen_name': 'catvalente', 'tweets': 32, 'simple_%': 46.88, 'reply_%': 9.38, 'retweet_%': 28.12, 'quote_%': 15.62}
+{'name': 'Logo 🏳️\u200d🌈', 'screen_name': 'LogoTV', 'tweets': 31, 'simple_%': 51.61, 'reply_%': 19.35, 'retweet_%': 29.03, 'quote_%': 0.0}
+{'name': 'Israel in Ireland', 'screen_name': 'IsraelinIreland', 'tweets': 29, 'simple_%': 6.9, 'reply_%': 3.45, 'retweet_%': 89.66, 'quote_%': 0.0}
+{'name': 'FormulaTV', 'screen_name': 'FormulaTV', 'tweets': 28, 'simple_%': 100.0, 'reply_%': 0.0, 'retweet_%': 0.0, 'quote_%': 0.0}
+{'name': 'BuzzFeed España', 'screen_name': 'BuzzFeedEspana', 'tweets': 27, 'simple_%': 88.89, 'reply_%': 3.7, 'retweet_%': 0.0, 'quote_%': 7.41}
+{'name': 'Arsen Ostrovsky', 'screen_name': 'Ostrov_A', 'tweets': 26, 'simple_%': 69.23, 'reply_%': 7.69, 'retweet_%': 15.38, 'quote_%': 7.69}
+{'name': 'Stéphane Bern', 'screen_name': 'bernstephane', 'tweets': 26, 'simple_%': 0.0, 'reply_%': 0.0, 'retweet_%': 100.0, 'quote_%': 0.0}
+{'name': 'El Mundo Today', 'screen_name': 'elmundotoday', 'tweets': 26, 'simple_%': 61.54, 'reply_%': 3.85, 'retweet_%': 34.62, 'quote_%': 0.0}
+{'name': 'Julia Hartley-Brewer', 'screen_name': 'JuliaHB1', 'tweets': 25, 'simple_%': 52.0, 'reply_%': 0.0, 'retweet_%': 40.0, 'quote_%': 8.0}
+{'name': 'Ani Bundel 😻', 'screen_name': 'anibundel', 'tweets': 25, 'simple_%': 56.0, 'reply_%': 8.0, 'retweet_%': 20.0, 'quote_%': 16.0}
+{'name': 'Michael Dickson', 'screen_name': 'michaeldickson', 'tweets': 25, 'simple_%': 8.0, 'reply_%': 0.0, 'retweet_%': 88.0, 'quote_%': 4.0}
+{'name': 'StandWithUs', 'screen_name': 'StandWithUs', 'tweets': 24, 'simple_%': 29.17, 'reply_%': 0.0, 'retweet_%': 66.67, 'quote_%': 4.17}
+{'name': 'Buzz.ie', 'screen_name': 'buzzdotie', 'tweets': 24, 'simple_%': 100.0, 'reply_%': 0.0, 'retweet_%': 0.0, 'quote_%': 0.0}
+{'name': 'playz', 'screen_name': 'playz', 'tweets': 24, 'simple_%': 20.83, 'reply_%': 8.33, 'retweet_%': 70.83, 'quote_%': 0.0}
+{'name': 'Daily Express', 'screen_name': 'Daily_Express', 'tweets': 23, 'simple_%': 100.0, 'reply_%': 0.0, 'retweet_%': 0.0, 'quote_%': 0.0}
+{'name': 'Mirror TV', 'screen_name': 'MirrorTV', 'tweets': 23, 'simple_%': 100.0, 'reply_%': 0.0, 'retweet_%': 0.0, 'quote_%': 0.0}
+{'name': 'SPIN South West', 'screen_name': 'SPINSouthWest', 'tweets': 23, 'simple_%': 56.52, 'reply_%': 0.0, 'retweet_%': 43.48, 'quote_%': 0.0}
+{'name': 'WHO Magazine', 'screen_name': 'WHOmagazine', 'tweets': 23, 'simple_%': 91.3, 'reply_%': 0.0, 'retweet_%': 0.0, 'quote_%': 8.7}
+{'name': 'DailyEdge', 'screen_name': 'dailyedge', 'tweets': 23, 'simple_%': 86.96, 'reply_%': 8.7, 'retweet_%': 4.35, 'quote_%': 0.0}
+{'name': 'Revista ¡HOLA!', 'screen_name': 'hola', 'tweets': 23, 'simple_%': 73.91, 'reply_%': 0.0, 'retweet_%': 26.09, 'quote_%': 0.0}
+{'name': 'Radio Times', 'screen_name': 'RadioTimes', 'tweets': 22, 'simple_%': 68.18, 'reply_%': 0.0, 'retweet_%': 27.27, 'quote_%': 4.55}
+{'name': 'Adrian Bradley', 'screen_name': 'adebradley', 'tweets': 22, 'simple_%': 63.64, 'reply_%': 9.09, 'retweet_%': 18.18, 'quote_%': 9.09}
+{'name': 'El Televisero', 'screen_name': 'eltelevisero', 'tweets': 22, 'simple_%': 100.0, 'reply_%': 0.0, 'retweet_%': 0.0, 'quote_%': 0.0}
+{'name': 'Mohammad ALQADI', 'screen_name': 'ALQadiPAL', 'tweets': 21, 'simple_%': 42.86, 'reply_%': 14.29, 'retweet_%': 42.86, 'quote_%': 0.0}
+{'name': 'Eurovision France 🇫🇷', 'screen_name': 'EurovisionF2', 'tweets': 21, 'simple_%': 80.95, 'reply_%': 0.0, 'retweet_%': 19.05, 'quote_%': 0.0}
+{'name': 'Fabien Randanne', 'screen_name': 'fabrandanne', 'tweets': 21, 'simple_%': 33.33, 'reply_%': 9.52, 'retweet_%': 42.86, 'quote_%': 14.29}
+{'name': 'Juan Ceñal', 'screen_name': 'ordago13', 'tweets': 21, 'simple_%': 33.33, 'reply_%': 0.0, 'retweet_%': 57.14, 'quote_%': 9.52}
+{'name': 'Zoe London', 'screen_name': 'zoelondondj', 'tweets': 21, 'simple_%': 76.19, 'reply_%': 0.0, 'retweet_%': 9.52, 'quote_%': 14.29}
+{'name': 'Patrick & Russell | GastroGays 🇮🇪', 'screen_name': 'GastroGays', 'tweets': 20, 'simple_%': 50.0, 'reply_%': 20.0, 'retweet_%': 10.0, 'quote_%': 20.0}
+{'name': 'David Sánchez de Castro', 'screen_name': 'SanchezdeCastro', 'tweets': 20, 'simple_%': 65.0, 'reply_%': 5.0, 'retweet_%': 20.0, 'quote_%': 10.0}
+{'name': 'Eurovision Rai', 'screen_name': 'EurovisionRai', 'tweets': 19, 'simple_%': 47.37, 'reply_%': 0.0, 'retweet_%': 52.63, 'quote_%': 0.0}
+{'name': 'Danny Wallace', 'screen_name': 'dannywallace', 'tweets': 19, 'simple_%': 73.68, 'reply_%': 0.0, 'retweet_%': 26.32, 'quote_%': 0.0}
+{'name': 'Ana Méndez', 'screen_name': 'AnaMendez', 'tweets': 18, 'simple_%': 22.22, 'reply_%': 0.0, 'retweet_%': 77.78, 'quote_%': 0.0}
+{'name': 'Paul Chuckle', 'screen_name': 'PaulChuckle2', 'tweets': 18, 'simple_%': 55.56, 'reply_%': 0.0, 'retweet_%': 0.0, 'quote_%': 44.44}
+{'name': 'Tiernan Douieb', 'screen_name': 'TiernanDouieb', 'tweets': 18, 'simple_%': 55.56, 'reply_%': 11.11, 'retweet_%': 16.67, 'quote_%': 16.67}
+{'name': 'één', 'screen_name': 'een', 'tweets': 18, 'simple_%': 83.33, 'reply_%': 5.56, 'retweet_%': 11.11, 'quote_%': 0.0}
+{'name': 'EL PAÍS', 'screen_name': 'el_pais', 'tweets': 18, 'simple_%': 55.56, 'reply_%': 0.0, 'retweet_%': 38.89, 'quote_%': 5.56}
+{'name': 'Jessica Flynn ⟠', 'screen_name': 'roflcopterftw', 'tweets': 18, 'simple_%': 72.22, 'reply_%': 0.0, 'retweet_%': 27.78, 'quote_%': 0.0}
+{'name': 'Sweden.se', 'screen_name': 'swedense', 'tweets': 18, 'simple_%': 33.33, 'reply_%': 66.67, 'retweet_%': 0.0, 'quote_%': 0.0}
+{'name': '20minutos.es', 'screen_name': '20m', 'tweets': 17, 'simple_%': 82.35, 'reply_%': 5.88, 'retweet_%': 11.76, 'quote_%': 0.0}
+3749 rows in 171 ms

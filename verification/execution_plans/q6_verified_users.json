@@ -1,0 +1,158 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "cs498_eurovision.users",
+    "parsedQuery": {
+      "verified": {
+        "$eq": true
+      }
+    },
+    "indexFilterSet": false,
+    "queryHash": "1FA8974C",
+    "planCacheShapeHash": "1FA8974C",
+    "planCacheKey": "BDA62C62",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 102,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "transformBy": {
+        "name": 1,
+        "screen_name": 1
+      },
+      "inputStage": {
+        "stage": "FETCH",
+        "nss": "cs498_eurovision.users",
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nss": "cs498_eurovision.users",
+          "keyPattern": {
+            "verified": 1
+          },
+          "indexName": "verified_1",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "verified": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": true,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "verified": [
+              "[true, true]"
+            ]
+          }
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 3749,
+    "executionTimeMillis": 2,
+    "executionTimeMicros": 2858,
+    "totalKeysExamined": 3749,
+    "totalDocsExamined": 3749,
+    "executionStages": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "nReturned": 3749,
+      "executionTimeMillisEstimate": 0,
+      "works": 3750,
+      "advanced": 3749,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "transformBy": {
+        "name": 1,
+        "screen_name": 1
+      },
+      "inputStage": {
+        "stage": "FETCH",
+        "nReturned": 3749,
+        "executionTimeMillisEstimate": 0,
+        "works": 3750,
+        "advanced": 3749,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "nss": "cs498_eurovision.users",
+        "docsExamined": 3749,
+        "alreadyHasObj": 0,
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nReturned": 3749,
+          "executionTimeMillisEstimate": 0,
+          "works": 3750,
+          "advanced": 3749,
+          "needTime": 0,
+          "needYield": 0,
+          "saveState": 0,
+          "restoreState": 0,
+          "isEOF": 1,
+          "nss": "cs498_eurovision.users",
+          "keyPattern": {
+            "verified": 1
+          },
+          "indexName": "verified_1",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "verified": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": true,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "verified": [
+              "[true, true]"
+            ]
+          },
+          "keysExamined": 3749,
+          "seeks": 1,
+          "dupsTested": 0,
+          "dupsDropped": 0,
+          "peakTrackedMemBytes": 0
+        }
+      }
+    }
+  },
+  "queryShapeHash": "2C88877828FAEFE5C603DBCB2907C7667E5069F012B920CFC71568B83DE3981F",
+  "command": {
+    "find": "users",
+    "filter": {
+      "verified": true
+    },
+    "projection": {
+      "name": 1,
+      "screen_name": 1
+    },
+    "$db": "cs498_eurovision"
+  },
+  "serverInfo": {
+    "host": "Anishas-MacBook-Air-5.local",
+    "port": 27017,
+    "version": "9.0.8",
+    "gitVersion": "115a0fe2dcd8edd5bacd4557bd2e741a8e080665"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0
+}

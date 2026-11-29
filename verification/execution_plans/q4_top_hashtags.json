@@ -1,0 +1,194 @@
+{
+  "explainVersion": "1",
+  "stages": [
+    {
+      "$cursor": {
+        "queryPlanner": {
+          "namespace": "cs498_eurovision.tweets",
+          "parsedQuery": {
+            "h": {
+              "$exists": true
+            }
+          },
+          "indexFilterSet": false,
+          "queryHash": "E8FF2D41",
+          "planCacheShapeHash": "E8FF2D41",
+          "planCacheKey": "CB12BEB7",
+          "optimizationTimeMillis": 0,
+          "optimizationTimeMicros": 72,
+          "cursorType": "regular",
+          "maxIndexedOrSolutionsReached": false,
+          "maxIndexedAndSolutionsReached": false,
+          "maxScansToExplodeReached": false,
+          "prunedSimilarIndexes": false,
+          "winningPlan": {
+            "isCached": false,
+            "stage": "PROJECTION_SIMPLE",
+            "transformBy": {
+              "h": 1,
+              "_id": 0
+            },
+            "inputStage": {
+              "stage": "COLLSCAN",
+              "filter": {
+                "h": {
+                  "$exists": true
+                }
+              },
+              "nss": "cs498_eurovision.tweets",
+              "direction": "forward"
+            }
+          },
+          "rejectedPlans": []
+        },
+        "executionStats": {
+          "executionSuccess": true,
+          "nReturned": 936228,
+          "executionTimeMillis": 541,
+          "executionTimeMicros": 541049,
+          "totalKeysExamined": 0,
+          "totalDocsExamined": 1217020,
+          "executionStages": {
+            "isCached": false,
+            "stage": "PROJECTION_SIMPLE",
+            "nReturned": 936228,
+            "executionTimeMillisEstimate": 61,
+            "works": 1217021,
+            "advanced": 936228,
+            "needTime": 280792,
+            "needYield": 0,
+            "saveState": 69,
+            "restoreState": 68,
+            "isEOF": 1,
+            "transformBy": {
+              "h": 1,
+              "_id": 0
+            },
+            "inputStage": {
+              "stage": "COLLSCAN",
+              "filter": {
+                "h": {
+                  "$exists": true
+                }
+              },
+              "nReturned": 936228,
+              "executionTimeMillisEstimate": 39,
+              "works": 1217021,
+              "advanced": 936228,
+              "needTime": 280792,
+              "needYield": 0,
+              "saveState": 69,
+              "restoreState": 68,
+              "isEOF": 1,
+              "nss": "cs498_eurovision.tweets",
+              "direction": "forward",
+              "docsExamined": 1217020,
+              "seeks": 0
+            }
+          }
+        }
+      },
+      "nReturned": 936228,
+      "executionTimeMillisEstimate": 449
+    },
+    {
+      "$unwind": {
+        "path": "$h"
+      },
+      "nReturned": 1374577,
+      "executionTimeMillisEstimate": 499
+    },
+    {
+      "$group": {
+        "_id": "$h",
+        "tweets": {
+          "$sum": {
+            "$const": 1
+          }
+        },
+        "$willBeMerged": false
+      },
+      "nReturned": 22470,
+      "executionTimeMillisEstimate": 523,
+      "maxAccumulatorMemoryUsageBytes": {
+        "tweets": 4673760
+      },
+      "totalOutputDataSizeBytes": 5628561,
+      "usedDisk": false,
+      "spills": 0,
+      "spilledDataStorageSize": 0,
+      "spilledBytes": 0,
+      "spilledRecords": 0,
+      "peakTrackedMemBytes": 5336451
+    },
+    {
+      "$sort": {
+        "sortKey": {
+          "tweets": -1,
+          "_id": 1
+        },
+        "limit": 100
+      },
+      "totalDataSizeSortedBytesEstimate": 33234,
+      "usedDisk": false,
+      "spills": 0,
+      "spilledBytes": 0,
+      "spilledRecords": 0,
+      "spilledDataStorageSize": 0,
+      "nReturned": 100,
+      "executionTimeMillisEstimate": 536,
+      "peakTrackedMemBytes": 34744
+    }
+  ],
+  "queryShapeHash": "A255D6BA33831229C510604E627C68B9A107753D6C4DBDB2D284D34D3E62C6AA",
+  "peakTrackedMemBytes": 5371195,
+  "serverInfo": {
+    "host": "Anishas-MacBook-Air-5.local",
+    "port": 27017,
+    "version": "9.0.8",
+    "gitVersion": "115a0fe2dcd8edd5bacd4557bd2e741a8e080665"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "command": {
+    "aggregate": "tweets",
+    "pipeline": [
+      {
+        "$match": {
+          "h": {
+            "$exists": true
+          }
+        }
+      },
+      {
+        "$unwind": "$h"
+      },
+      {
+        "$group": {
+          "_id": "$h",
+          "tweets": {
+            "$sum": 1
+          }
+        }
+      },
+      {
+        "$sort": {
+          "tweets": -1,
+          "_id": 1
+        }
+      },
+      {
+        "$limit": 100
+      }
+    ],
+    "cursor": {},
+    "allowDiskUse": true,
+    "$db": "cs498_eurovision"
+  },
+  "ok": 1.0
+}

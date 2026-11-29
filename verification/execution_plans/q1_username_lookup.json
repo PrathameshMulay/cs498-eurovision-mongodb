@@ -1,0 +1,155 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "cs498_eurovision.users",
+    "parsedQuery": {
+      "screen_name": {
+        "$eq": "blcklcfr"
+      }
+    },
+    "indexFilterSet": false,
+    "queryHash": "82CC6CCC",
+    "planCacheShapeHash": "82CC6CCC",
+    "planCacheKey": "E7A7FCD9",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 199,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "transformBy": {
+        "_id": 1
+      },
+      "inputStage": {
+        "stage": "FETCH",
+        "nss": "cs498_eurovision.users",
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nss": "cs498_eurovision.users",
+          "keyPattern": {
+            "screen_name": 1
+          },
+          "indexName": "screen_name_1",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "screen_name": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "screen_name": [
+              "[\"blcklcfr\", \"blcklcfr\"]"
+            ]
+          }
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 1,
+    "executionTimeMillis": 0,
+    "executionTimeMicros": 350,
+    "totalKeysExamined": 1,
+    "totalDocsExamined": 1,
+    "executionStages": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "nReturned": 1,
+      "executionTimeMillisEstimate": 0,
+      "works": 2,
+      "advanced": 1,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "transformBy": {
+        "_id": 1
+      },
+      "inputStage": {
+        "stage": "FETCH",
+        "nReturned": 1,
+        "executionTimeMillisEstimate": 0,
+        "works": 2,
+        "advanced": 1,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "nss": "cs498_eurovision.users",
+        "docsExamined": 1,
+        "alreadyHasObj": 0,
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nReturned": 1,
+          "executionTimeMillisEstimate": 0,
+          "works": 2,
+          "advanced": 1,
+          "needTime": 0,
+          "needYield": 0,
+          "saveState": 0,
+          "restoreState": 0,
+          "isEOF": 1,
+          "nss": "cs498_eurovision.users",
+          "keyPattern": {
+            "screen_name": 1
+          },
+          "indexName": "screen_name_1",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "screen_name": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "screen_name": [
+              "[\"blcklcfr\", \"blcklcfr\"]"
+            ]
+          },
+          "keysExamined": 1,
+          "seeks": 1,
+          "dupsTested": 0,
+          "dupsDropped": 0,
+          "peakTrackedMemBytes": 0
+        }
+      }
+    }
+  },
+  "queryShapeHash": "4C49FE2A2BDF782BC694309EA4D27BEE4343550ED490662B5CB5E8F25DC08454",
+  "command": {
+    "find": "users",
+    "filter": {
+      "screen_name": "blcklcfr"
+    },
+    "projection": {
+      "_id": 1
+    },
+    "$db": "cs498_eurovision"
+  },
+  "serverInfo": {
+    "host": "Anishas-MacBook-Air-5.local",
+    "port": 27017,
+    "version": "9.0.8",
+    "gitVersion": "115a0fe2dcd8edd5bacd4557bd2e741a8e080665"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0
+}

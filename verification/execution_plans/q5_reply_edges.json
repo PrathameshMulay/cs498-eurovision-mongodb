@@ -1,0 +1,99 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "cs498_eurovision.reply_edges",
+    "parsedQuery": {},
+    "indexFilterSet": false,
+    "queryHash": "B1CE459B",
+    "planCacheShapeHash": "B1CE459B",
+    "planCacheKey": "7317833F",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 96,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "transformBy": {
+        "a": 1,
+        "b": 1,
+        "_id": 0
+      },
+      "inputStage": {
+        "stage": "COLLSCAN",
+        "nss": "cs498_eurovision.reply_edges",
+        "direction": "forward"
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 23079,
+    "executionTimeMillis": 5,
+    "executionTimeMicros": 5172,
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 23079,
+    "executionStages": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "nReturned": 23079,
+      "executionTimeMillisEstimate": 0,
+      "works": 23080,
+      "advanced": 23079,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "transformBy": {
+        "a": 1,
+        "b": 1,
+        "_id": 0
+      },
+      "inputStage": {
+        "stage": "COLLSCAN",
+        "nReturned": 23079,
+        "executionTimeMillisEstimate": 0,
+        "works": 23080,
+        "advanced": 23079,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "nss": "cs498_eurovision.reply_edges",
+        "direction": "forward",
+        "docsExamined": 23079,
+        "seeks": 0
+      }
+    }
+  },
+  "queryShapeHash": "D711A1CD0E890AA45C8267A561172900DD584212F390F7F04D9C72F7BCD1EFC5",
+  "command": {
+    "find": "reply_edges",
+    "filter": {},
+    "projection": {
+      "a": 1,
+      "b": 1,
+      "_id": 0
+    },
+    "$db": "cs498_eurovision"
+  },
+  "serverInfo": {
+    "host": "Anishas-MacBook-Air-5.local",
+    "port": 27017,
+    "version": "9.0.8",
+    "gitVersion": "115a0fe2dcd8edd5bacd4557bd2e741a8e080665"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0
+}

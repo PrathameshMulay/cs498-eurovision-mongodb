@@ -1,0 +1,93 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "cs498_eurovision.tweets",
+    "parsedQuery": {
+      "c": {
+        "$not": {
+          "$exists": true
+        }
+      }
+    },
+    "indexFilterSet": false,
+    "queryHash": "39149F06",
+    "planCacheShapeHash": "39149F06",
+    "planCacheKey": "6E04D48F",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 83,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "c": {
+          "$not": {
+            "$exists": true
+          }
+        }
+      },
+      "nss": "cs498_eurovision.tweets",
+      "direction": "forward"
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 1194253,
+    "executionTimeMillis": 164,
+    "executionTimeMicros": 164240,
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 1217020,
+    "executionStages": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "c": {
+          "$not": {
+            "$exists": true
+          }
+        }
+      },
+      "nReturned": 1194253,
+      "executionTimeMillisEstimate": 125,
+      "works": 1217021,
+      "advanced": 1194253,
+      "needTime": 22767,
+      "needYield": 0,
+      "saveState": 5,
+      "restoreState": 5,
+      "isEOF": 1,
+      "nss": "cs498_eurovision.tweets",
+      "direction": "forward",
+      "docsExamined": 1217020,
+      "seeks": 0
+    }
+  },
+  "queryShapeHash": "55F9D9D7562033B538FF8757124A12F5CCBD17C04E574C73753BC8D07BF7E581",
+  "command": {
+    "find": "tweets",
+    "filter": {
+      "c": {
+        "$exists": false
+      }
+    },
+    "$db": "cs498_eurovision"
+  },
+  "serverInfo": {
+    "host": "Anishas-MacBook-Air-5.local",
+    "port": 27017,
+    "version": "9.0.8",
+    "gitVersion": "115a0fe2dcd8edd5bacd4557bd2e741a8e080665"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0
+}

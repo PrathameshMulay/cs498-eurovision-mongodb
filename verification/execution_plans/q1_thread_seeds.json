@@ -1,0 +1,167 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "cs498_eurovision.tweets",
+    "parsedQuery": {
+      "$and": [
+        {
+          "u": {
+            "$eq": 945629878153510912
+          }
+        },
+        {
+          "x": {
+            "$exists": true
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "84EE330C",
+    "planCacheShapeHash": "84EE330C",
+    "planCacheKey": "13D1FF01",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 182,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "FETCH",
+      "filter": {
+        "x": {
+          "$exists": true
+        }
+      },
+      "nss": "cs498_eurovision.tweets",
+      "inputStage": {
+        "stage": "IXSCAN",
+        "nss": "cs498_eurovision.tweets",
+        "keyPattern": {
+          "u": 1,
+          "t": 1
+        },
+        "indexName": "u_1_t_1",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "u": [],
+          "t": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "u": [
+            "[945629878153510912, 945629878153510912]"
+          ],
+          "t": [
+            "[MinKey, MaxKey]"
+          ]
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 13,
+    "executionTimeMillis": 0,
+    "executionTimeMicros": 363,
+    "totalKeysExamined": 23,
+    "totalDocsExamined": 23,
+    "executionStages": {
+      "isCached": false,
+      "stage": "FETCH",
+      "filter": {
+        "x": {
+          "$exists": true
+        }
+      },
+      "nReturned": 13,
+      "executionTimeMillisEstimate": 0,
+      "works": 24,
+      "advanced": 13,
+      "needTime": 10,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "nss": "cs498_eurovision.tweets",
+      "docsExamined": 23,
+      "alreadyHasObj": 0,
+      "inputStage": {
+        "stage": "IXSCAN",
+        "nReturned": 23,
+        "executionTimeMillisEstimate": 0,
+        "works": 24,
+        "advanced": 23,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "nss": "cs498_eurovision.tweets",
+        "keyPattern": {
+          "u": 1,
+          "t": 1
+        },
+        "indexName": "u_1_t_1",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "u": [],
+          "t": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "u": [
+            "[945629878153510912, 945629878153510912]"
+          ],
+          "t": [
+            "[MinKey, MaxKey]"
+          ]
+        },
+        "keysExamined": 23,
+        "seeks": 1,
+        "dupsTested": 0,
+        "dupsDropped": 0,
+        "peakTrackedMemBytes": 0
+      }
+    }
+  },
+  "queryShapeHash": "7714502B1207832CDF9A8A2CA2CF0591B8385F66D49F9474328478E14F2CC7EF",
+  "command": {
+    "find": "tweets",
+    "filter": {
+      "u": {
+        "$in": [
+          945629878153510912
+        ]
+      },
+      "x": {
+        "$exists": true
+      }
+    },
+    "$db": "cs498_eurovision"
+  },
+  "serverInfo": {
+    "host": "Anishas-MacBook-Air-5.local",
+    "port": 27017,
+    "version": "9.0.8",
+    "gitVersion": "115a0fe2dcd8edd5bacd4557bd2e741a8e080665"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0
+}

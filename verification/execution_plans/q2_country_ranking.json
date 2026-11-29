@@ -1,0 +1,254 @@
+{
+  "explainVersion": "2",
+  "stages": [
+    {
+      "$cursor": {
+        "queryPlanner": {
+          "namespace": "cs498_eurovision.tweets",
+          "parsedQuery": {
+            "c": {
+              "$exists": true
+            }
+          },
+          "indexFilterSet": false,
+          "queryHash": "607F9385",
+          "planCacheShapeHash": "607F9385",
+          "planCacheKey": "EF0C3383",
+          "optimizationTimeMillis": 0,
+          "optimizationTimeMicros": 385,
+          "cursorType": "regular",
+          "maxIndexedOrSolutionsReached": false,
+          "maxIndexedAndSolutionsReached": false,
+          "maxScansToExplodeReached": false,
+          "prunedSimilarIndexes": false,
+          "winningPlan": {
+            "isCached": false,
+            "queryPlan": {
+              "stage": "GROUP",
+              "planNodeId": 4,
+              "inputStage": {
+                "stage": "FETCH",
+                "planNodeId": 2,
+                "filter": {
+                  "c": {
+                    "$exists": true
+                  }
+                },
+                "nss": "cs498_eurovision.tweets",
+                "inputStage": {
+                  "stage": "IXSCAN",
+                  "planNodeId": 1,
+                  "nss": "cs498_eurovision.tweets",
+                  "keyPattern": {
+                    "c": 1
+                  },
+                  "indexName": "c_1",
+                  "isMultiKey": false,
+                  "multiKeyPaths": {
+                    "c": []
+                  },
+                  "isUnique": false,
+                  "isSparse": false,
+                  "isPartial": true,
+                  "indexVersion": 2,
+                  "direction": "forward",
+                  "indexBounds": {
+                    "c": [
+                      "[MinKey, MaxKey]"
+                    ]
+                  }
+                }
+              }
+            },
+            "slotBasedPlan": {
+              "slots": "$$RESULT=s12 env: { s5 = {\"c\" : 1} }",
+              "stages": "[4] project [s12 = newObj(\"_id\", s11, \"tweets\", s9)] \n[4] group [s11] [s9 = _internalCount::accumulate(s9, 1)] spillSlots[s10] mergingExprs[_internalCount::merge(s10)] \n[4] project [s11 = (s8 ?: null)] \n[2] filter {exists(s8)} \n[2] fetch s1 = seek, s6 = result, s7 = recordId, s4 = inSnapshotId, s2 = inIndexIdent, s3 = inIndexKey, s5 = inIndexKeyPattern [s8 = c] @\"b80eb8d4-6734-4afb-8a18-3960ba146506\" \n[1] ixseek seekKeyLow = KS(0A01) seekKeyHigh = KS(F0FE) [s3 = indexKey, s1 = recordId, s4 = snapshotId, s2 = indexIdent] [] @\"b80eb8d4-6734-4afb-8a18-3960ba146506\" @\"c_1\" forward "
+            }
+          },
+          "rejectedPlans": []
+        },
+        "executionStats": {
+          "executionSuccess": true,
+          "nReturned": 228,
+          "executionTimeMillis": 66,
+          "executionTimeMicros": 66522,
+          "totalKeysExamined": 22767,
+          "totalDocsExamined": 22767,
+          "executionStages": {
+            "stage": "project",
+            "planNodeId": 4,
+            "nReturned": 228,
+            "executionTimeMillisEstimate": 23,
+            "opens": 1,
+            "closes": 1,
+            "saveState": 7,
+            "restoreState": 6,
+            "isEOF": 1,
+            "projections": {
+              "12": "newObj(\"_id\", s11, \"tweets\", s9) "
+            },
+            "inputStage": {
+              "stage": "group",
+              "planNodeId": 4,
+              "nReturned": 228,
+              "executionTimeMillisEstimate": 23,
+              "opens": 1,
+              "closes": 1,
+              "saveState": 7,
+              "restoreState": 6,
+              "isEOF": 1,
+              "groupBySlots": [
+                11
+              ],
+              "expressions": {
+                "9": "_internalCount::accumulate(s9, 1) ",
+                "initExprs": {
+                  "9": null,
+                  "mergingExprs": {
+                    "10": "_internalCount::merge(s10) "
+                  }
+                }
+              },
+              "usedDisk": false,
+              "spills": 0,
+              "spilledBytes": 0,
+              "spilledRecords": 0,
+              "spilledDataStorageSize": 0,
+              "peakTrackedMemBytes": 15249,
+              "inputStage": {
+                "stage": "project",
+                "planNodeId": 4,
+                "nReturned": 22767,
+                "executionTimeMillisEstimate": 0,
+                "opens": 1,
+                "closes": 2,
+                "saveState": 7,
+                "restoreState": 6,
+                "isEOF": 1,
+                "projections": {
+                  "11": "(s8 ?: null) "
+                },
+                "inputStage": {
+                  "stage": "filter",
+                  "planNodeId": 2,
+                  "nReturned": 22767,
+                  "executionTimeMillisEstimate": 0,
+                  "opens": 1,
+                  "closes": 2,
+                  "saveState": 7,
+                  "restoreState": 6,
+                  "isEOF": 1,
+                  "numTested": 22767,
+                  "filter": "exists(s8) ",
+                  "inputStage": {
+                    "stage": "fetch",
+                    "planNodeId": 2,
+                    "nReturned": 22767,
+                    "executionTimeMillisEstimate": 0,
+                    "opens": 1,
+                    "closes": 1,
+                    "saveState": 7,
+                    "restoreState": 6,
+                    "isEOF": 1,
+                    "numReads": 22767,
+                    "inputStage": {
+                      "stage": "ixseek",
+                      "planNodeId": 1,
+                      "nReturned": 22767,
+                      "executionTimeMillisEstimate": 0,
+                      "opens": 1,
+                      "closes": 1,
+                      "saveState": 7,
+                      "restoreState": 6,
+                      "isEOF": 1,
+                      "indexName": "c_1",
+                      "keysExamined": 22767,
+                      "seeks": 1,
+                      "numReads": 22768,
+                      "indexKeySlot": 3,
+                      "recordIdSlot": 1,
+                      "snapshotIdSlot": 4,
+                      "indexIdentSlot": 2,
+                      "outputSlots": [],
+                      "indexKeysToInclude": "00000000000000000000000000000000",
+                      "seekKeyLow": "KS(0A01) ",
+                      "seekKeyHigh": "KS(F0FE) "
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "nReturned": 228,
+      "executionTimeMillisEstimate": 66
+    },
+    {
+      "$sort": {
+        "sortKey": {
+          "tweets": -1,
+          "_id": 1
+        },
+        "limit": 10
+      },
+      "totalDataSizeSortedBytesEstimate": 3320,
+      "usedDisk": false,
+      "spills": 0,
+      "spilledBytes": 0,
+      "spilledRecords": 0,
+      "spilledDataStorageSize": 0,
+      "nReturned": 10,
+      "executionTimeMillisEstimate": 66,
+      "peakTrackedMemBytes": 3440
+    }
+  ],
+  "queryShapeHash": "A9F44607DC93BB478A04112F90244154F5C536F97FB7A2F249F35B34D2A2CCD7",
+  "peakTrackedMemBytes": 18689,
+  "serverInfo": {
+    "host": "Anishas-MacBook-Air-5.local",
+    "port": 27017,
+    "version": "9.0.8",
+    "gitVersion": "115a0fe2dcd8edd5bacd4557bd2e741a8e080665"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "command": {
+    "aggregate": "tweets",
+    "pipeline": [
+      {
+        "$match": {
+          "c": {
+            "$exists": true
+          }
+        }
+      },
+      {
+        "$group": {
+          "_id": "$c",
+          "tweets": {
+            "$sum": 1
+          }
+        }
+      },
+      {
+        "$sort": {
+          "tweets": -1,
+          "_id": 1
+        }
+      },
+      {
+        "$limit": 10
+      }
+    ],
+    "cursor": {},
+    "allowDiskUse": true,
+    "$db": "cs498_eurovision"
+  },
+  "ok": 1.0
+}
