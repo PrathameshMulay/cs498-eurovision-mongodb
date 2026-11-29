@@ -1,0 +1,20 @@
+FINAL DATA INTEGRITY CHECKS
+==================================================
+Total tweets: 1217020
+
+TWEET TYPE DISTRIBUTION
+rt : 783506
+s : 351438
+q : 46479
+r : 35597
+
+Category totals match: True
+Invalid tweet categories: 0
+Tweets missing author ID: 0
+Reply tweets missing text: 0
+Reply tweets missing timestamp: 0
+Self-reply edges: 0
+Invalid reply frequencies: 0
+Source files processed: 8
+
+INTEGRITY CHECKS COMPLETED

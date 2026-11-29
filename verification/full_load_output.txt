@@ -1,0 +1,13 @@
+pass 1: collecting replied-to tweet ids ...
+  33370 replied-to tweet ids
+Eurovision3.json {'read': 65746, 'loaded': 65745, 'malformed': 0, 'skipped_not_tweet': 1, 'in_threads': 4372}
+Eurovision4.json {'read': 240477, 'loaded': 226170, 'malformed': 0, 'skipped_not_tweet': 14307, 'in_threads': 10311}
+Eurovision5.json {'read': 129425, 'loaded': 119473, 'malformed': 0, 'skipped_not_tweet': 9952, 'in_threads': 3552}
+Eurovision6.json {'read': 185256, 'loaded': 171011, 'malformed': 0, 'skipped_not_tweet': 14245, 'in_threads': 4903}
+Eurovision7.json {'read': 131369, 'loaded': 121266, 'malformed': 0, 'skipped_not_tweet': 10103, 'in_threads': 2742}
+Eurovision8.json {'read': 113880, 'loaded': 105124, 'malformed': 0, 'skipped_not_tweet': 8756, 'in_threads': 2627}
+Eurovision9.json {'read': 63228, 'loaded': 58368, 'malformed': 0, 'skipped_not_tweet': 4860, 'in_threads': 1642}
+Eurovision10.json {'read': 362287, 'loaded': 350322, 'malformed': 0, 'skipped_not_tweet': 11965, 'in_threads': 10431}
+TOTAL {'read': 1291668, 'loaded': 1217479, 'malformed': 0, 'skipped_not_tweet': 74189, 'in_threads': 40580}
+collections: {'tweets': 1217020, 'users': 448592, 'reply_edges': 23079}
+dataSize 117 MB, indexSize 45 MB, storageSize 57 MB

@@ -1,0 +1,22 @@
+SOURCE REPLY EDGE VERIFICATION
+==================================================
+Checking: Eurovision3.json
+Checking: Eurovision4.json
+Checking: Eurovision5.json
+Checking: Eurovision6.json
+Checking: Eurovision7.json
+Checking: Eurovision8.json
+Checking: Eurovision9.json
+Checking: Eurovision10.json
+
+FINAL RESULTS
+==================================================
+Expected distinct edges: 23079
+Actual distinct edges: 23079
+Edge sets match: True
+Missing edges: 0
+Unexpected edges: 0
+Duplicate reply observations: 6
+Reply frequency mismatches: 5
+Expected reply events: 25127
+Stored reply frequencies: 25133

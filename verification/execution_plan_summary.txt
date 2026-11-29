@@ -1,0 +1,94 @@
+CS498 EXECUTION PLAN ANALYSIS
+=======================================================
+
+Q1_USERNAME_LOOKUP
+-------------------------------------------------------
+Stages: FETCH, IXSCAN, PROJECTION_SIMPLE
+Indexes: screen_name_1
+Documents examined: 1
+Keys examined: 1
+Rows returned at cursor: 1
+Execution time (ms): 0
+Saved: verification/execution_plans/q1_username_lookup.json
+
+Q1_THREAD_SEEDS
+-------------------------------------------------------
+Stages: FETCH, IXSCAN
+Indexes: u_1_t_1
+Documents examined: 23
+Keys examined: 23
+Rows returned at cursor: 13
+Execution time (ms): 0
+Saved: verification/execution_plans/q1_thread_seeds.json
+
+Q2_COUNTRY_RANKING
+-------------------------------------------------------
+Stages: FETCH, GROUP, IXSCAN, fetch, filter, group, ixseek, project
+Indexes: c_1
+Documents examined: 22767
+Keys examined: 22767
+Rows returned at cursor: 228
+Execution time (ms): 66
+Saved: verification/execution_plans/q2_country_ranking.json
+
+Q2_MISSING_COUNTRY
+-------------------------------------------------------
+Stages: COLLSCAN
+Indexes: None reported
+Documents examined: 1217020
+Keys examined: 0
+Rows returned at cursor: 1194253
+Execution time (ms): 164
+Saved: verification/execution_plans/q2_missing_country.json
+
+Q3_TOP_USER
+-------------------------------------------------------
+Stages: COLLSCAN, GROUP, group, project, scan
+Indexes: _id_
+Documents examined: 1217020
+Keys examined: 0
+Rows returned at cursor: 448592
+Execution time (ms): 534
+Saved: verification/execution_plans/q3_top_user.json
+
+Q4_TOP_HASHTAGS
+-------------------------------------------------------
+Stages: COLLSCAN, PROJECTION_SIMPLE
+Indexes: None reported
+Documents examined: 1217020
+Keys examined: 0
+Rows returned at cursor: 936228
+Execution time (ms): 541
+Saved: verification/execution_plans/q4_top_hashtags.json
+
+Q5_REPLY_EDGES
+-------------------------------------------------------
+Stages: COLLSCAN, PROJECTION_SIMPLE
+Indexes: None reported
+Documents examined: 23079
+Keys examined: 0
+Rows returned at cursor: 23079
+Execution time (ms): 5
+Saved: verification/execution_plans/q5_reply_edges.json
+
+Q6_VERIFIED_USERS
+-------------------------------------------------------
+Stages: FETCH, IXSCAN, PROJECTION_SIMPLE
+Indexes: verified_1
+Documents examined: 3749
+Keys examined: 3749
+Rows returned at cursor: 3749
+Execution time (ms): 2
+Saved: verification/execution_plans/q6_verified_users.json
+
+Q6_TWEET_TYPE_AGGREGATION
+-------------------------------------------------------
+Stages: GROUP, IXSCAN, PROJECTION_COVERED, group, ixscan_generic, project
+Indexes: u_1_t_1
+Documents examined: 0
+Keys examined: 14011
+Rows returned at cursor: 4965
+Execution time (ms): 11
+Saved: verification/execution_plans/q6_tweet_type_aggregation.json
+
+EXECUTION PLAN ANALYSIS COMPLETED
